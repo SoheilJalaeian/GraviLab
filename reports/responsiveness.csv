@@ -1,0 +1,19 @@
+line,y0_px,y1_px,g,x_px,y_px,probability,reading_tolerance,source_id,locator,statistic,window
+Col-0,456,207,0.0033,261,300,0.6265060241,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,0.005,305,285,0.686746988,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,0.01,385,263,0.7751004016,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,0.05,550,233,0.8955823293,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,0.1,621,225,0.9277108434,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,0.166,672,221,0.9437751004,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,0.38,757,216,0.9638554217,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,0.5,785,215,0.9678714859,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+Col-0,456,207,1,857,212,0.9799196787,0.01606425703,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.003,1019,425,0.1214574899,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.005,1071,416,0.1578947368,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.01,1143,401,0.2186234818,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.05,1308,352,0.4170040486,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.1,1380,327,0.5182186235,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.166,1432,309,0.5910931174,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.38,1517,282,0.7004048583,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.5,1545,274,0.7327935223,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window
+pgm-1,455,208,0.92,1614,257,0.8016194332,0.01619433198,Fig2,"Figure 2a, PDF page 5 at 216 dpi","digitized published logistic curve, response toward gravity",84-120 h scoring window

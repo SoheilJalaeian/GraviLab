@@ -1,0 +1,5 @@
+source_id,locator,platform,line,light,days,trait,rotational_1g_vs_external,2g_vs_external,2g_vs_rotational,6g_vs_external,6g_vs_rotational
+LDC,Table 1,ground LDC,Col-0 CycB1:GUS,dark,2,seedling total length,increase p<0.05,NS,NS,NS,NS
+LDC,Table 1,ground LDC,Col-0 CycB1:GUS,dark,4,seedling total length,increase p<0.01,increase p<0.01,NS,increase p<0.01,NS
+LDC,Fig 1a and Results,ground LDC,Col-0 CycB1:GUS,dark,2,root total length,NA,NA,NA,NA,NA
+LDC,Fig 1b and Results,ground LDC,Col-0 CycB1:GUS,dark,4,root total length,NA,NA,NA,NA,NA

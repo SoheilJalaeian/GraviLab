@@ -1,0 +1,10 @@
+seed: 5748516
+draws: 1000
+alpha: 1.0
+weight_cap: 4
+correlations: [0, 0.5]
+model_version: "1.0"
+gene_sets:
+  "GO:0009416": response to light stimulus
+  "GO:0071555": cell wall organization
+  "GO:0051301": cell division

@@ -1,0 +1,55 @@
+condition_id,experiment_id,mission,run,platform,species,line,tissue,stage,light_schedule,exposure_h,gravity_label,nominal_g,actual_g,gravity_mode,control_id
+SG-1-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Blue,48,µg,0,NA,orbital microgravity,SG-1-6
+SG-1-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Blue,48,0.1 g,0.1,NA,onboard centrifuge,SG-1-6
+SG-1-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Blue,48,0.3 g,0.3,NA,onboard centrifuge,SG-1-6
+SG-1-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Blue,48,0.5 g,0.5,NA,onboard centrifuge,SG-1-6
+SG-1-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Blue,48,0.8 g,0.8,NA,onboard centrifuge,SG-1-6
+SG-1-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Blue,48,1 g,1,NA,onboard centrifuge,SG-1-6
+SG-2-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red,48,µg,0,NA,orbital microgravity,SG-2-6
+SG-2-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red,48,0.1 g,0.1,NA,onboard centrifuge,SG-2-6
+SG-2-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red,48,0.3 g,0.3,NA,onboard centrifuge,SG-2-6
+SG-2-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red,48,0.5 g,0.5,NA,onboard centrifuge,SG-2-6
+SG-2-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red,48,0.8 g,0.8,NA,onboard centrifuge,SG-2-6
+SG-2-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red,48,1 g,1,NA,onboard centrifuge,SG-2-6
+SG-3-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red then blue,48,µg,0,NA,orbital microgravity,SG-3-6
+SG-3-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red then blue,48,0.1 g,0.1,NA,onboard centrifuge,SG-3-6
+SG-3-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red then blue,48,0.3 g,0.3,NA,onboard centrifuge,SG-3-6
+SG-3-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red then blue,48,0.5 g,0.5,NA,onboard centrifuge,SG-3-6
+SG-3-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red then blue,48,0.8 g,0.8,NA,onboard centrifuge,SG-3-6
+SG-3-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,Ler,seedling,96-144 h,Red then blue,48,1 g,1,NA,onboard centrifuge,SG-3-6
+SG-4-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Blue,48,µg,0,NA,orbital microgravity,SG-4-6
+SG-4-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Blue,48,0.1 g,0.1,NA,onboard centrifuge,SG-4-6
+SG-4-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Blue,48,0.3 g,0.3,NA,onboard centrifuge,SG-4-6
+SG-4-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Blue,48,0.5 g,0.5,NA,onboard centrifuge,SG-4-6
+SG-4-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Blue,48,0.8 g,0.8,NA,onboard centrifuge,SG-4-6
+SG-4-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Blue,48,1 g,1,NA,onboard centrifuge,SG-4-6
+SG-5-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red,48,µg,0,NA,orbital microgravity,SG-5-6
+SG-5-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red,48,0.1 g,0.1,NA,onboard centrifuge,SG-5-6
+SG-5-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red,48,0.3 g,0.3,NA,onboard centrifuge,SG-5-6
+SG-5-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red,48,0.5 g,0.5,NA,onboard centrifuge,SG-5-6
+SG-5-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red,48,0.8 g,0.8,NA,onboard centrifuge,SG-5-6
+SG-5-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red,48,1 g,1,NA,onboard centrifuge,SG-5-6
+SG-6-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red then blue,48,µg,0,NA,orbital microgravity,SG-6-6
+SG-6-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red then blue,48,0.1 g,0.1,NA,onboard centrifuge,SG-6-6
+SG-6-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red then blue,48,0.3 g,0.3,NA,onboard centrifuge,SG-6-6
+SG-6-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red then blue,48,0.5 g,0.5,NA,onboard centrifuge,SG-6-6
+SG-6-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red then blue,48,0.8 g,0.8,NA,onboard centrifuge,SG-6-6
+SG-6-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyA,seedling,96-144 h,Red then blue,48,1 g,1,NA,onboard centrifuge,SG-6-6
+SG-7-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Blue,48,µg,0,NA,orbital microgravity,SG-7-6
+SG-7-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Blue,48,0.1 g,0.1,NA,onboard centrifuge,SG-7-6
+SG-7-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Blue,48,0.3 g,0.3,NA,onboard centrifuge,SG-7-6
+SG-7-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Blue,48,0.5 g,0.5,NA,onboard centrifuge,SG-7-6
+SG-7-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Blue,48,0.8 g,0.8,NA,onboard centrifuge,SG-7-6
+SG-7-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Blue,48,1 g,1,NA,onboard centrifuge,SG-7-6
+SG-8-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red,48,µg,0,NA,orbital microgravity,SG-8-6
+SG-8-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red,48,0.1 g,0.1,NA,onboard centrifuge,SG-8-6
+SG-8-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red,48,0.3 g,0.3,NA,onboard centrifuge,SG-8-6
+SG-8-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red,48,0.5 g,0.5,NA,onboard centrifuge,SG-8-6
+SG-8-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red,48,0.8 g,0.8,NA,onboard centrifuge,SG-8-6
+SG-8-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red,48,1 g,1,NA,onboard centrifuge,SG-8-6
+SG-9-1,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red then blue,48,µg,0,NA,orbital microgravity,SG-9-6
+SG-9-2,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red then blue,48,0.1 g,0.1,NA,onboard centrifuge,SG-9-6
+SG-9-3,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red then blue,48,0.3 g,0.3,NA,onboard centrifuge,SG-9-6
+SG-9-4,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red then blue,48,0.5 g,0.5,NA,onboard centrifuge,SG-9-6
+SG-9-5,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red then blue,48,0.8 g,0.8,NA,onboard centrifuge,SG-9-6
+SG-9-6,SG1+SG2,ISS 35-36 / 41,not resolved per cell,ISS EMCS,Arabidopsis thaliana,phyB,seedling,96-144 h,Red then blue,48,1 g,1,NA,onboard centrifuge,SG-9-6

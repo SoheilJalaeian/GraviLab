@@ -1,0 +1,109 @@
+Characteristics[Run Number],Factor Value[Organism Part],Factor Value[Altered Gravity],Factor Value[Genotype],Factor Value[Treatment],samples,source_id
+1,cotyledon,0.004G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,cotyledon,0.004G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+1,cotyledon,0.006G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,cotyledon,0.006G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+1,hypocotyl,0.004G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,hypocotyl,0.004G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+1,hypocotyl,0.006G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,hypocotyl,0.006G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+1,mature root,0.004G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,mature root,0.004G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+1,mature root,0.006G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,mature root,0.006G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+1,root tip,0.004G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,root tip,0.004G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+1,root tip,0.006G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+1,root tip,0.006G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1,2,OSD480
+2,cotyledon,0.29G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,cotyledon,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480
+2,cotyledon,0.526G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,cotyledon,0.526G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,cotyledon,0.645G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,cotyledon,0.645G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,cotyledon,0.763G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,cotyledon,0.763G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,cotyledon,1G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,cotyledon,1G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1,2,OSD480
+2,hypocotyl,0.29G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,hypocotyl,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480
+2,hypocotyl,0.526G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,hypocotyl,0.526G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,hypocotyl,0.645G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,hypocotyl,0.645G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,hypocotyl,0.763G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,hypocotyl,0.763G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,hypocotyl,1G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,hypocotyl,1G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1,2,OSD480
+2,mature root,0.29G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,mature root,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480
+2,mature root,0.526G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,mature root,0.526G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,mature root,0.645G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,mature root,0.645G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,mature root,0.763G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,mature root,0.763G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,mature root,1G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,mature root,1G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1,2,OSD480
+2,root tip,0.29G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,root tip,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480
+2,root tip,0.526G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,root tip,0.526G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,root tip,0.645G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,root tip,0.645G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,root tip,0.763G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,root tip,0.763G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+2,root tip,1G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+2,root tip,1G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+3,cotyledon,0.011G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+3,cotyledon,0.011G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+3,cotyledon,0.107G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,cotyledon,0.107G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,cotyledon,0.127G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,cotyledon,0.127G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,cotyledon,0.166G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,cotyledon,0.166G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,hypocotyl,0.011G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+3,hypocotyl,0.011G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+3,hypocotyl,0.107G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,hypocotyl,0.107G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,hypocotyl,0.127G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,hypocotyl,0.127G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,hypocotyl,0.166G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,hypocotyl,0.166G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,mature root,0.011G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+3,mature root,0.011G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+3,mature root,0.107G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,mature root,0.107G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,mature root,0.127G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,mature root,0.127G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,mature root,0.166G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,mature root,0.166G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,root tip,0.011G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+3,root tip,0.011G by centrifugation,pgm-1,Light Treatment 1,4,OSD480
+3,root tip,0.107G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,root tip,0.107G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,root tip,0.127G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,root tip,0.127G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+3,root tip,0.166G by centrifugation,Wild Type,Light Treatment 2,4,OSD480
+3,root tip,0.166G by centrifugation,pgm-1,Light Treatment 2,4,OSD480
+4,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,cotyledon,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480
+4,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,hypocotyl,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480
+4,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,mature root,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480
+4,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1,4,OSD480
+4,root tip,0.38G by centrifugation,pgm-1,Light Treatment 1,2,OSD480

@@ -1,0 +1,409 @@
+Source Name,Sample Name,Characteristics[Organism],Characteristics[Strain],Characteristics[Run Number],Factor Value[Organism Part],Factor Value[Altered Gravity],Factor Value[Genotype],Factor Value[Treatment]
+107pc3,107pc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pc4,107pc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,pgm-1,Light Treatment 2
+107ph3,107ph3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,pgm-1,Light Treatment 2
+107ph4,107ph4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pm3,107pm3,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pm4,107pm4,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pr3,107pr3,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pr4,107pr4,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,pgm-1,Light Treatment 2
+004cc1,004cc1,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cc2,004cc2,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cc3,004cc3,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cc4,004cc4,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,Wild Type,Light Treatment 1
+004ch1,004ch1,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,Wild Type,Light Treatment 1
+004ch2,004ch2,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,Wild Type,Light Treatment 1
+004ch3,004ch3,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,Wild Type,Light Treatment 1
+004ch4,004ch4,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cm1,004cm1,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cm2,004cm2,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cm3,004cm3,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cm4,004cm4,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cr1,004cr1,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cr2,004cr2,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cr3,004cr3,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,Wild Type,Light Treatment 1
+004cr4,004cr4,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,Wild Type,Light Treatment 1
+004pc1,004pc1,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pc2,004pc2,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pc3,004pc3,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pc4,004pc4,Arabidopsis thaliana,Col-0,1,cotyledon,0.004G by centrifugation,pgm-1,Light Treatment 1
+004ph1,004ph1,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,pgm-1,Light Treatment 1
+004ph2,004ph2,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,pgm-1,Light Treatment 1
+004ph3,004ph3,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,pgm-1,Light Treatment 1
+004ph4,004ph4,Arabidopsis thaliana,Col-0,1,hypocotyl,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pm1,004pm1,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pm2,004pm2,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pm3,004pm3,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pm4,004pm4,Arabidopsis thaliana,Col-0,1,mature root,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pr1,004pr1,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pr2,004pr2,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pr3,004pr3,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,pgm-1,Light Treatment 1
+004pr4,004pr4,Arabidopsis thaliana,Col-0,1,root tip,0.004G by centrifugation,pgm-1,Light Treatment 1
+006cc1,006cc1,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cc2,006cc2,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cc3,006cc3,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cc4,006cc4,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,Wild Type,Light Treatment 1
+006ch1,006ch1,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,Wild Type,Light Treatment 1
+006ch2,006ch2,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,Wild Type,Light Treatment 1
+006ch3,006ch3,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,Wild Type,Light Treatment 1
+006ch4,006ch4,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cm1,006cm1,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cm2,006cm2,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cm3,006cm3,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cm4,006cm4,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cr1,006cr1,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cr2,006cr2,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cr3,006cr3,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,Wild Type,Light Treatment 1
+006cr4,006cr4,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,Wild Type,Light Treatment 1
+006pc1,006pc1,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pc2,006pc2,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pc3,006pc3,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pc4,006pc4,Arabidopsis thaliana,Col-0,1,cotyledon,0.006G by centrifugation,pgm-1,Light Treatment 1
+006ph1,006ph1,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,pgm-1,Light Treatment 1
+006ph2,006ph2,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,pgm-1,Light Treatment 1
+006ph3,006ph3,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,pgm-1,Light Treatment 1
+006ph4,006ph4,Arabidopsis thaliana,Col-0,1,hypocotyl,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pm1,006pm1,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pm2,006pm2,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pm3,006pm3,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pm4,006pm4,Arabidopsis thaliana,Col-0,1,mature root,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pr1,006pr1,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pr2,006pr2,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pr3,006pr3,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,pgm-1,Light Treatment 1
+006pr4,006pr4,Arabidopsis thaliana,Col-0,1,root tip,0.006G by centrifugation,pgm-1,Light Treatment 1
+011cc1,011cc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cc2,011cc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cc3,011cc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cc4,011cc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,Wild Type,Light Treatment 1
+011ch1,011ch1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,Wild Type,Light Treatment 1
+011ch2,011ch2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,Wild Type,Light Treatment 1
+011ch3,011ch3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,Wild Type,Light Treatment 1
+011ch4,011ch4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cm1,011cm1,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cm2,011cm2,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cm3,011cm3,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cm4,011cm4,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cr1,011cr1,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cr2,011cr2,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cr3,011cr3,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,Wild Type,Light Treatment 1
+011cr4,011cr4,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,Wild Type,Light Treatment 1
+011pc1,011pc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pc2,011pc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pc3,011pc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pc4,011pc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.011G by centrifugation,pgm-1,Light Treatment 1
+011ph1,011ph1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,pgm-1,Light Treatment 1
+011ph2,011ph2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,pgm-1,Light Treatment 1
+011ph3,011ph3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,pgm-1,Light Treatment 1
+011ph4,011ph4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pm1,011pm1,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pm2,011pm2,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pm3,011pm3,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pm4,011pm4,Arabidopsis thaliana,Col-0,3,mature root,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pr1,011pr1,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pr2,011pr2,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pr3,011pr3,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,pgm-1,Light Treatment 1
+011pr4,011pr4,Arabidopsis thaliana,Col-0,3,root tip,0.011G by centrifugation,pgm-1,Light Treatment 1
+029cc1,029cc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cc2,029cc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cc3,029cc3,Arabidopsis thaliana,Col-0,4,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cc4,029cc4,Arabidopsis thaliana,Col-0,4,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cc5,029cc5,Arabidopsis thaliana,Col-0,4,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cc6,029cc6,Arabidopsis thaliana,Col-0,4,cotyledon,0.29G by centrifugation,Wild Type,Light Treatment 1
+029ch1,029ch1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1
+029ch2,029ch2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1
+029ch3,029ch3,Arabidopsis thaliana,Col-0,4,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1
+029ch4,029ch4,Arabidopsis thaliana,Col-0,4,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1
+029ch5,029ch5,Arabidopsis thaliana,Col-0,4,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1
+029ch6,029ch6,Arabidopsis thaliana,Col-0,4,hypocotyl,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cm1,029cm1,Arabidopsis thaliana,Col-0,2,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cm2,029cm2,Arabidopsis thaliana,Col-0,2,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cm3,029cm3,Arabidopsis thaliana,Col-0,4,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cm4,029cm4,Arabidopsis thaliana,Col-0,4,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cm5,029cm5,Arabidopsis thaliana,Col-0,4,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cm6,029cm6,Arabidopsis thaliana,Col-0,4,mature root,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cr1,029cr1,Arabidopsis thaliana,Col-0,2,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cr2,029cr2,Arabidopsis thaliana,Col-0,2,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cr3,029cr3,Arabidopsis thaliana,Col-0,4,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cr4,029cr4,Arabidopsis thaliana,Col-0,4,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cr5,029cr5,Arabidopsis thaliana,Col-0,4,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1
+029cr6,029cr6,Arabidopsis thaliana,Col-0,4,root tip,0.29G by centrifugation,Wild Type,Light Treatment 1
+029pc1,029pc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pc2,029pc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pc3,029pc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pc4,029pc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.29G by centrifugation,pgm-1,Light Treatment 1
+029ph1,029ph1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.29G by centrifugation,pgm-1,Light Treatment 1
+029ph2,029ph2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.29G by centrifugation,pgm-1,Light Treatment 1
+029ph3,029ph3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.29G by centrifugation,pgm-1,Light Treatment 1
+029ph4,029ph4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pm1,029pm1,Arabidopsis thaliana,Col-0,2,mature root,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pm2,029pm2,Arabidopsis thaliana,Col-0,2,mature root,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pm3,029pm3,Arabidopsis thaliana,Col-0,2,mature root,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pm4,029pm4,Arabidopsis thaliana,Col-0,2,mature root,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pr1,029pr1,Arabidopsis thaliana,Col-0,2,root tip,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pr2,029pr2,Arabidopsis thaliana,Col-0,2,root tip,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pr3,029pr3,Arabidopsis thaliana,Col-0,2,root tip,0.29G by centrifugation,pgm-1,Light Treatment 1
+029pr4,029pr4,Arabidopsis thaliana,Col-0,2,root tip,0.29G by centrifugation,pgm-1,Light Treatment 1
+038cc1,038cc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cc2,038cc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cc3,038cc3,Arabidopsis thaliana,Col-0,4,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cc4,038cc4,Arabidopsis thaliana,Col-0,4,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cc5,038cc5,Arabidopsis thaliana,Col-0,2,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cc6,038cc6,Arabidopsis thaliana,Col-0,2,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cc7,038cc7,Arabidopsis thaliana,Col-0,4,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cc8,038cc8,Arabidopsis thaliana,Col-0,4,cotyledon,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch1,038ch1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch2,038ch2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch3,038ch3,Arabidopsis thaliana,Col-0,4,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch4,038ch4,Arabidopsis thaliana,Col-0,4,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch5,038ch5,Arabidopsis thaliana,Col-0,2,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch6,038ch6,Arabidopsis thaliana,Col-0,2,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch7,038ch7,Arabidopsis thaliana,Col-0,4,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038ch8,038ch8,Arabidopsis thaliana,Col-0,4,hypocotyl,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm1,038cm1,Arabidopsis thaliana,Col-0,2,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm2,038cm2,Arabidopsis thaliana,Col-0,2,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm3,038cm3,Arabidopsis thaliana,Col-0,4,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm4,038cm4,Arabidopsis thaliana,Col-0,4,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm5,038cm5,Arabidopsis thaliana,Col-0,2,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm6,038cm6,Arabidopsis thaliana,Col-0,2,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm7,038cm7,Arabidopsis thaliana,Col-0,4,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cm8,038cm8,Arabidopsis thaliana,Col-0,4,mature root,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr1,038cr1,Arabidopsis thaliana,Col-0,2,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr2,038cr2,Arabidopsis thaliana,Col-0,2,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr3,038cr3,Arabidopsis thaliana,Col-0,4,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr4,038cr4,Arabidopsis thaliana,Col-0,4,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr5,038cr5,Arabidopsis thaliana,Col-0,2,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr6,038cr6,Arabidopsis thaliana,Col-0,2,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr7,038cr7,Arabidopsis thaliana,Col-0,4,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038cr8,038cr8,Arabidopsis thaliana,Col-0,4,root tip,0.38G by centrifugation,Wild Type,Light Treatment 1
+038pc1,038pc1,Arabidopsis thaliana,Col-0,4,cotyledon,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pc2,038pc2,Arabidopsis thaliana,Col-0,4,cotyledon,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pc3,038pc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pc4,038pc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.38G by centrifugation,pgm-1,Light Treatment 1
+038ph1,038ph1,Arabidopsis thaliana,Col-0,4,hypocotyl,0.38G by centrifugation,pgm-1,Light Treatment 1
+038ph2,038ph2,Arabidopsis thaliana,Col-0,4,hypocotyl,0.38G by centrifugation,pgm-1,Light Treatment 1
+038ph3,038ph3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.38G by centrifugation,pgm-1,Light Treatment 1
+038ph4,038ph4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pm1,038pm1,Arabidopsis thaliana,Col-0,4,mature root,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pm2,038pm2,Arabidopsis thaliana,Col-0,4,mature root,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pm3,038pm3,Arabidopsis thaliana,Col-0,2,mature root,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pm4,038pm4,Arabidopsis thaliana,Col-0,2,mature root,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pr1,038pr1,Arabidopsis thaliana,Col-0,4,root tip,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pr2,038pr2,Arabidopsis thaliana,Col-0,4,root tip,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pr3,038pr3,Arabidopsis thaliana,Col-0,2,root tip,0.38G by centrifugation,pgm-1,Light Treatment 1
+038pr4,038pr4,Arabidopsis thaliana,Col-0,2,root tip,0.38G by centrifugation,pgm-1,Light Treatment 1
+107cc1,107cc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cc2,107cc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cc3,107cc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cc4,107cc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,Wild Type,Light Treatment 2
+107ch1,107ch1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,Wild Type,Light Treatment 2
+107ch2,107ch2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,Wild Type,Light Treatment 2
+107ch3,107ch3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,Wild Type,Light Treatment 2
+107ch4,107ch4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cm1,107cm1,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cm2,107cm2,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cm3,107cm3,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cm4,107cm4,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cr1,107cr1,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cr2,107cr2,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cr3,107cr3,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,Wild Type,Light Treatment 2
+107cr4,107cr4,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,Wild Type,Light Treatment 2
+107pc1,107pc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pc2,107pc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.107G by centrifugation,pgm-1,Light Treatment 2
+107ph1,107ph1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,pgm-1,Light Treatment 2
+107ph2,107ph2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pm1,107pm1,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pm2,107pm2,Arabidopsis thaliana,Col-0,3,mature root,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pr1,107pr1,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,pgm-1,Light Treatment 2
+107pr2,107pr2,Arabidopsis thaliana,Col-0,3,root tip,0.107G by centrifugation,pgm-1,Light Treatment 2
+127cc1,127cc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cc2,127cc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cc3,127cc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cc4,127cc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,Wild Type,Light Treatment 2
+127ch1,127ch1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,Wild Type,Light Treatment 2
+127ch2,127ch2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,Wild Type,Light Treatment 2
+127ch3,127ch3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,Wild Type,Light Treatment 2
+127ch4,127ch4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cm1,127cm1,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cm2,127cm2,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cm3,127cm3,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cm4,127cm4,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cr1,127cr1,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cr2,127cr2,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cr3,127cr3,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,Wild Type,Light Treatment 2
+127cr4,127cr4,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,Wild Type,Light Treatment 2
+127pc1,127pc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pc2,127pc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pc3,127pc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pc4,127pc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.127G by centrifugation,pgm-1,Light Treatment 2
+127ph1,127ph1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,pgm-1,Light Treatment 2
+127ph2,127ph2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,pgm-1,Light Treatment 2
+127ph3,127ph3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,pgm-1,Light Treatment 2
+127ph4,127ph4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pm1,127pm1,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pm2,127pm2,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pm3,127pm3,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pm4,127pm4,Arabidopsis thaliana,Col-0,3,mature root,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pr1,127pr1,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pr2,127pr2,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pr3,127pr3,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,pgm-1,Light Treatment 2
+127pr4,127pr4,Arabidopsis thaliana,Col-0,3,root tip,0.127G by centrifugation,pgm-1,Light Treatment 2
+166cc1,166cc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cc2,166cc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cc3,166cc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cc4,166cc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,Wild Type,Light Treatment 2
+166ch1,166ch1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,Wild Type,Light Treatment 2
+166ch2,166ch2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,Wild Type,Light Treatment 2
+166ch3,166ch3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,Wild Type,Light Treatment 2
+166ch4,166ch4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cm1,166cm1,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cm2,166cm2,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cm3,166cm3,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cm4,166cm4,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cr1,166cr1,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cr2,166cr2,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cr3,166cr3,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,Wild Type,Light Treatment 2
+166cr4,166cr4,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,Wild Type,Light Treatment 2
+166pc1,166pc1,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pc2,166pc2,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pc3,166pc3,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pc4,166pc4,Arabidopsis thaliana,Col-0,3,cotyledon,0.166G by centrifugation,pgm-1,Light Treatment 2
+166ph1,166ph1,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,pgm-1,Light Treatment 2
+166ph2,166ph2,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,pgm-1,Light Treatment 2
+166ph3,166ph3,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,pgm-1,Light Treatment 2
+166ph4,166ph4,Arabidopsis thaliana,Col-0,3,hypocotyl,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pm1,166pm1,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pm2,166pm2,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pm3,166pm3,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pm4,166pm4,Arabidopsis thaliana,Col-0,3,mature root,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pr1,166pr1,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pr2,166pr2,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pr3,166pr3,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,pgm-1,Light Treatment 2
+166pr4,166pr4,Arabidopsis thaliana,Col-0,3,root tip,0.166G by centrifugation,pgm-1,Light Treatment 2
+1cc1,1cc1,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,Wild Type,Light Treatment 1
+1cc2,1cc2,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,Wild Type,Light Treatment 1
+1cc3,1cc3,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,Wild Type,Light Treatment 1
+1cc4,1cc4,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,Wild Type,Light Treatment 1
+1ch1,1ch1,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,Wild Type,Light Treatment 1
+1ch2,1ch2,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,Wild Type,Light Treatment 1
+1ch3,1ch3,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,Wild Type,Light Treatment 1
+1ch4,1ch4,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,Wild Type,Light Treatment 1
+1cm1,1cm1,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,Wild Type,Light Treatment 1
+1cm2,1cm2,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,Wild Type,Light Treatment 1
+1cm3,1cm3,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,Wild Type,Light Treatment 1
+1cm4,1cm4,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,Wild Type,Light Treatment 1
+1cr1,1cr1,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,Wild Type,Light Treatment 1
+1cr2,1cr2,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,Wild Type,Light Treatment 1
+1cr3,1cr3,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,Wild Type,Light Treatment 1
+1cr4,1cr4,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,Wild Type,Light Treatment 1
+1pc1,1pc1,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,pgm-1,Light Treatment 1
+1pc2,1pc2,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,pgm-1,Light Treatment 1
+1pc3,1pc3,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,pgm-1,Light Treatment 1
+1pc4,1pc4,Arabidopsis thaliana,Col-0,2,cotyledon,1G by centrifugation,pgm-1,Light Treatment 1
+1ph1,1ph1,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,pgm-1,Light Treatment 1
+1ph2,1ph2,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,pgm-1,Light Treatment 1
+1ph3,1ph3,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,pgm-1,Light Treatment 1
+1ph4,1ph4,Arabidopsis thaliana,Col-0,2,hypocotyl,1G by centrifugation,pgm-1,Light Treatment 1
+1pm1,1pm1,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,pgm-1,Light Treatment 1
+1pm2,1pm2,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,pgm-1,Light Treatment 1
+1pm3,1pm3,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,pgm-1,Light Treatment 1
+1pm4,1pm4,Arabidopsis thaliana,Col-0,2,mature root,1G by centrifugation,pgm-1,Light Treatment 1
+1pr1,1pr1,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,pgm-1,Light Treatment 1
+1pr2,1pr2,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,pgm-1,Light Treatment 1
+1pr3,1pr3,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,pgm-1,Light Treatment 1
+1pr4,1pr4,Arabidopsis thaliana,Col-0,2,root tip,1G by centrifugation,pgm-1,Light Treatment 1
+526cc1,526cc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cc2,526cc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cc3,526cc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cc4,526cc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,Wild Type,Light Treatment 1
+526ch1,526ch1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,Wild Type,Light Treatment 1
+526ch2,526ch2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,Wild Type,Light Treatment 1
+526ch3,526ch3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,Wild Type,Light Treatment 1
+526ch4,526ch4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cm1,526cm1,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cm2,526cm2,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cm3,526cm3,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cm4,526cm4,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cr1,526cr1,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cr2,526cr2,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cr3,526cr3,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,Wild Type,Light Treatment 1
+526cr4,526cr4,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,Wild Type,Light Treatment 1
+526pc1,526pc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pc2,526pc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pc3,526pc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pc4,526pc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.526G by centrifugation,pgm-1,Light Treatment 1
+526ph1,526ph1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,pgm-1,Light Treatment 1
+526ph2,526ph2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,pgm-1,Light Treatment 1
+526ph3,526ph3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,pgm-1,Light Treatment 1
+526ph4,526ph4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pm1,526pm1,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pm2,526pm2,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pm3,526pm3,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pm4,526pm4,Arabidopsis thaliana,Col-0,2,mature root,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pr1,526pr1,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pr2,526pr2,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pr3,526pr3,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,pgm-1,Light Treatment 1
+526pr4,526pr4,Arabidopsis thaliana,Col-0,2,root tip,0.526G by centrifugation,pgm-1,Light Treatment 1
+645cc1,645cc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cc2,645cc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cc3,645cc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cc4,645cc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,Wild Type,Light Treatment 1
+645ch1,645ch1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,Wild Type,Light Treatment 1
+645ch2,645ch2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,Wild Type,Light Treatment 1
+645ch3,645ch3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,Wild Type,Light Treatment 1
+645ch4,645ch4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cm1,645cm1,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cm2,645cm2,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cm3,645cm3,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cm4,645cm4,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cr1,645cr1,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cr2,645cr2,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cr3,645cr3,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,Wild Type,Light Treatment 1
+645cr4,645cr4,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,Wild Type,Light Treatment 1
+645pc1,645pc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pc2,645pc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pc3,645pc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pc4,645pc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.645G by centrifugation,pgm-1,Light Treatment 1
+645ph1,645ph1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,pgm-1,Light Treatment 1
+645ph2,645ph2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,pgm-1,Light Treatment 1
+645ph3,645ph3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,pgm-1,Light Treatment 1
+645ph4,645ph4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pm1,645pm1,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pm2,645pm2,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pm3,645pm3,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pm4,645pm4,Arabidopsis thaliana,Col-0,2,mature root,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pr1,645pr1,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pr2,645pr2,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pr3,645pr3,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,pgm-1,Light Treatment 1
+645pr4,645pr4,Arabidopsis thaliana,Col-0,2,root tip,0.645G by centrifugation,pgm-1,Light Treatment 1
+763cc1,763cc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cc2,763cc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cc3,763cc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cc4,763cc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,Wild Type,Light Treatment 1
+763ch1,763ch1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,Wild Type,Light Treatment 1
+763ch2,763ch2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,Wild Type,Light Treatment 1
+763ch3,763ch3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,Wild Type,Light Treatment 1
+763ch4,763ch4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cm1,763cm1,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cm2,763cm2,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cm3,763cm3,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cm4,763cm4,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cr1,763cr1,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cr2,763cr2,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cr3,763cr3,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,Wild Type,Light Treatment 1
+763cr4,763cr4,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,Wild Type,Light Treatment 1
+763pc1,763pc1,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pc2,763pc2,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pc3,763pc3,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pc4,763pc4,Arabidopsis thaliana,Col-0,2,cotyledon,0.763G by centrifugation,pgm-1,Light Treatment 1
+763ph1,763ph1,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,pgm-1,Light Treatment 1
+763ph2,763ph2,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,pgm-1,Light Treatment 1
+763ph3,763ph3,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,pgm-1,Light Treatment 1
+763ph4,763ph4,Arabidopsis thaliana,Col-0,2,hypocotyl,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pm1,763pm1,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pm2,763pm2,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pm3,763pm3,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pm4,763pm4,Arabidopsis thaliana,Col-0,2,mature root,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pr1,763pr1,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pr2,763pr2,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pr3,763pr3,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,pgm-1,Light Treatment 1
+763pr4,763pr4,Arabidopsis thaliana,Col-0,2,root tip,0.763G by centrifugation,pgm-1,Light Treatment 1

@@ -1,0 +1,21 @@
+Source Name,Sample Name,Characteristics[Organism],Characteristics[Ecotype],Characteristics[Material Type],Factor Value[Spaceflight],Factor Value[Altered Gravity]
+Sample 111,Atha_Ler-0_sl_FLT_uG_Rep1,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,uG
+Sample 114,Atha_Ler-0_sl_FLT_uG_Rep2,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,uG
+Sample 116,Atha_Ler-0_sl_FLT_uG_Rep3,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,uG
+Sample 120,Atha_Ler-0_sl_FLT_uG_Rep4,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,uG
+Sample 131,Atha_Ler-0_sl_FLT_0.09G_Rep1,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.09G by centrifugation
+Sample 136,Atha_Ler-0_sl_FLT_0.09G_Rep2,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.09G by centrifugation
+Sample 139,Atha_Ler-0_sl_FLT_0.09G_Rep3,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.09G by centrifugation
+Sample 135,Atha_Ler-0_sl_FLT_0.18G_Rep1,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.18G by centrifugation
+Sample 151,Atha_Ler-0_sl_FLT_0.18G_Rep2,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.18G by centrifugation
+Sample 156,Atha_Ler-0_sl_FLT_0.18G_Rep3,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.18G by centrifugation
+Sample 154,Atha_Ler-0_sl_FLT_0.36G_Rep1,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.36G by centrifugation
+Sample 160,Atha_Ler-0_sl_FLT_0.36G_Rep2,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.36G by centrifugation
+Sample 211,Atha_Ler-0_sl_FLT_0.36G_Rep3,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.36G by centrifugation
+Sample 171,Atha_Ler-0_sl_FLT_0.57G_Rep1,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.57G by centrifugation
+Sample 176,Atha_Ler-0_sl_FLT_0.57G_Rep2,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.57G by centrifugation
+Sample 214,Atha_Ler-0_sl_FLT_0.57G_Rep3,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.57G by centrifugation
+Sample 231,Atha_Ler-0_sl_FLT_0.57G_Rep4,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,0.57G by centrifugation
+Sample 175,Atha_Ler-0_sl_FLT_1G_Rep1,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,1G by centrifugation
+Sample 179,Atha_Ler-0_sl_FLT_1G_Rep2,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,1G by centrifugation
+Sample 235,Atha_Ler-0_sl_FLT_1G_Rep3,Arabidopsis thaliana,Landsberg ecotype,Seedlings,Space Flight,1G by centrifugation

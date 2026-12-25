@@ -1,0 +1,14 @@
+date,service,query,screened_record,decision,reason,evidence_group
+2026-12-24,PubMed,Arabidopsis fractional gravity centrifuge root elongation shoot growth spaceflight ISS Kiss,PMID 27507239,include,primary flight growth,SG1+SG2
+2026-12-24,PubMed,same,PMID 30694478,exclude,preparation protocol,protocol
+2026-12-24,PubMed,same,PMID 29948124,exclude,meristem cell endpoints,red light
+2026-12-24,PubMed,same,PMID 34685382,exclude,transcriptomic endpoint,root RNA
+2026-12-24,NTRS,Arabidopsis partial gravity root elongation shoot growth phototropic blue Vandenbrink,20040087429,exclude,lateral root set point angle,lateral roots
+2026-12-24,NTRS,same,20040088489,exclude,lateral root tropisms without matched 48 h series,lateral roots
+2026-12-24,NTRS,same,20040142093,exclude,ARG1 genetics,ARG1
+2026-12-24,OSDR,Arabidopsis partial gravity fractional centrifuge root elongation shoot growth,OSD-314,context,Col-0 with ground control,SG2+SG3
+2026-12-24,OSDR,same,OSD-346,exclude,mutant RNA from related design,SG1+SG2
+2026-12-24,OSDR,roadmap,OSD-251,context,overlap and regrouping,SG1+SG2
+2026-12-24,OSDR,roadmap,OSD-480,secondary,orientation,PGP
+2026-12-24,Springer,Arabidopsis thaliana hypergravity 2g rotational Manzano length root Fig. 1,10.1007/s12217-012-9301-1,context,ground total lengths,LDC
+2026-12-24,PubMed,Kiss 2012 Arabidopsis phototropism photostimulation fractional gravity Arabidopsis root growth 0.3 48 hours microgravity tropi,PMID 22481136,exclude,abstract reports curvature and no verifiable matched increment table,Tropi

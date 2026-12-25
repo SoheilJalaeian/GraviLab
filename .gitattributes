@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+
+# Keep the exact bytes recorded in data/sources.csv and reports/checksums.csv.
+data/raw/** -text whitespace=cr-at-eol
+data/curated/** -text linguist-generated=true
+config/** -text
+reports/** -text whitespace=cr-at-eol linguist-generated=true
+reports/configuration.txt whitespace=cr-at-eol,-blank-at-eof
+reports/model_card.md linguist-generated=false

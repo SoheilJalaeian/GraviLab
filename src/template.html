@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seedling growth at lunar and Martian gravity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193345;background:#f2f5f4;font:16px/1.58 system-ui,sans-serif}
+header{background:#102e3b;color:white;border-top:5px solid #70dbc4}
+.wrap,main{width:min(1070px,94%);margin:auto}.wrap{padding:42px 2% 32px}
+h1{font:normal clamp(36px,5.5vw,66px)/1.09 Georgia,serif;max-width:850px;margin:20px 0;letter-spacing:-.035em}
+h2{font:normal 33px/1.14 Georgia,serif;letter-spacing:-.02em;margin:9px 0 19px}
+h3{margin:25px 0 14px;font-size:18px}p{max-width:80ch;margin:12px 0}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:750;color:#05715f}
+header .eyebrow{color:#89e5ce}header p{font-size:18px;color:#d6e6e8}nav{display:flex;flex-wrap:wrap;gap:22px;margin-top:23px}
+nav a{color:#a6ebda}a{color:#036558;text-underline-offset:4px}
+section{background:white;margin:22px 0;padding:clamp(16px,4vw,46px);border:1px solid #dbe3e4;border-radius:14px}
+aside{background:#fff5e7;border-left:4px solid #be6833;padding:16px 20px;margin:20px 0;color:#643b20}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.stats div{padding:16px 20px;background:#eaf6f3;border-radius:8px}.stats strong{display:block;color:#075f54;font-size:clamp(21px,3vw,32px);letter-spacing:-.03em}
+img{display:block;width:100%;height:auto;margin:20px 0 10px}
+small,figcaption{font-size:14px;color:#485d69;display:block;margin:12px 0}
+.scroll{overflow:auto;margin:18px 0}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:11px 9px;border-bottom:1px solid #dae3e3}th{background:#edf4f4;color:#214850}
+td:first-child,th:first-child{text-align:left}b{color:#006858}tbody tr:hover{background:#f0f9f8}
+.toggle{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}button{border:1px solid #ccdad9;background:#fff;border-radius:6px;padding:10px 13px;color:#244854;font:600 14px system-ui;cursor:pointer}
+button[aria-pressed=true]{background:#096a61;color:white;border-color:#096a61}
+button:hover{border-color:#07665b}footer{padding:0 6px 35px;font-size:14px}
+@media(max-width:620px){.stats{grid-template-columns:1fr}nav{gap:12px}section{margin:12px 0}.wrap{padding:28px 0}body{font-size:15px}}
+@media print{nav,.toggle{display:none}section{border:0;padding:0}body,header{background:white;color:#162f3d}header p,header .eyebrow{color:#162f3d}img,table,.stats{break-inside:avoid}table{font-size:9px}.scroll{overflow:visible}th,td{padding:4px}}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">Flight research &nbsp; / &nbsp; ISS · EMCS &nbsp; / &nbsp; Arabidopsis thaliana</div>
+<h1>Seedling growth at lunar and Martian gravity</h1>
+<p>Which plants stay closest to their own onboard 1 g growth? Three lines, three light schedules and a 48-hour observation window.</p>
+<nav><a href="dashboard.html">Interactive dashboard</a><a href="#results">Findings</a><a href="#compare">Compare conditions</a><a href="#validation">Validation</a><a href="#evidence">Other evidence</a><a href="#sources">Sources</a></nav></div></header>
+<main>
+<section id="results"><div class="eyebrow">01 &nbsp; / &nbsp; Findings</div>
+<h2>Gravity reduced average error for both traits</h2>
+<p>We removed one gravity level at a time and predicted all nine line and light combinations. These numbers compare the mean absolute error of copying the onboard 1 g control with the error of the selected method.</p>
+<div class="stats"><div>Roots · linear interpolation<strong>0.639 → 0.505 mm</strong>21% lower error</div><div>Shoots · ridge regression<strong>0.474 → 0.368 mm</strong>22% lower error</div></div>
+<p><b>No line consistently matched its control across light schedules and traits.</b> Under red light, Ler root growth was closest by point estimate at both destinations. Under blue light, phyA shoot growth was closest at both. These are candidates for a repeat experiment.</p>
+<aside><strong>Low coverage limits the comparisons.</strong> The 95% sensitivity ranges included just @@coverage@@. They track uncertainty in reported means. Actual prediction errors were often larger.</aside>
+@@main@@
+<figcaption>Whiskers show 1,000-draw sensitivity ranges. The dashed line marks growth equal to each line’s own control. More elongation can move a line farther from its reference. A small control can inflate a percentage.</figcaption></section>
+<section id="compare"><div class="eyebrow">02 &nbsp; / &nbsp; Destination reports</div><h2>Compare plants under the same light</h2>
+<p>Seedlings grew for 96 hours in white light before the 48-hour directional treatment. The combined schedule began with one hour of red. The Moon and Mars values are interpolations at 0.166 and 0.38 g. All measurements come from the ISS.</p>
+@@explorer@@
+<figcaption>The chart spans the measured range. The first point represents orbital microgravity. Blue-light Ler roots lack three reliable SE bars. The shoot model smooths the observations, including the 1 g point. The table always uses the measured 1 g denominator.</figcaption>
+<h3>What the comparisons mean</h3><p>We compared absolute deviations from 100% in each joint draw. A pair remains unresolved when its central 95% interval includes zero. The comparisons are exploratory and unadjusted for multiple testing.</p>
+<p>For Ler roots under red light at Mars, the two nearest means give 1.51 + 0.40 × (2.03 − 1.51) = <b>1.718 mm</b>. Dividing by 1.63 mm gives 105.4%. Moving the partial-gravity coordinates up 5% in a stress test leaves both comparisons with Ler unresolved. The experiment does not establish a stable ranking.</p></section>
+<section id="validation"><div class="eyebrow">03 &nbsp; / &nbsp; Within-study validation</div><h2>Where the predictions missed</h2>
+<p>B0 copies the control. B1 joins neighboring means. M1 fits a quadratic response with line and light effects. M2 adds gravity interactions. Each gravity column gives mean absolute error in millimetres for nine omitted conditions. The check marks identify the selected models.</p>
+@@metrics@@
+<small>Bias is predicted minus observed. Worst is the largest absolute miss. Retention errors use percentage points. The final column counts held-out means within the sensitivity interval as a percentage.</small>
+@@residuals@@
+<p>The largest misses for both selected methods involved phyB under red then blue light. Root growth at 0.8 g was underestimated by 1.56 mm. Shoot growth at 0.1 g was overestimated by 1.03 mm. B0 performed best for roots at 0.3 g and shoots at 0.1 g.</p>
+<p>Dropping microgravity leaves only three bracketed folds. B1 then narrowly outperforms M1 for shoots (0.335 versus 0.344 mm). With capped inverse-variance weights the shoot M1 error rises to 0.387 mm. Excluding ambiguous root SEs leaves 33 comparable test cells and B1 still leads.</p>
+<h3>What to measure next</h3><p>Repeat the red-to-blue sequence and both single-color treatments in independent runs at 0.166, 0.38 and 1 g. Record cassette position, acceleration and irradiance per seedling. Pair root imaging with shoot imaging, especially for phyB. Mean interval widths for Moon and Mars differ by less than 0.02 mm for either trait, giving little reason to prioritize one destination on precision alone.</p></section>
+<section id="evidence"><div class="eyebrow">04 &nbsp; / &nbsp; Complementary evidence</div><h2>What the RNA and orientation studies add</h2>
+<p>The OSD-251 whole-seedling samples overlap the flight series. NASA’s processed contrasts group samples at different gravities. We used all available signed effects for genes directly tagged for light response (65), cell wall organization (23) or cell division (32). RNA was collected after exposure and excluded from the predictor.</p>
+@@omics@@
+<p>At 0.18 g the cell wall set had a median log₂ change of +0.270 while the light-response set had −0.205. The sets move in different directions. There is no cassette-level match to test whether expression and growth changed together.</p>
+<p>OSD-314 compares Col-0 seedlings under red light or darkness with a ground reference. The 0.34 g condition cannot substitute for an onboard-controlled Ler growth observation.</p>
+<h3>Root orientation is a different endpoint</h3>
+@@orientation@@
+<figcaption>Approximate readings from Canaday et al., Figure 2a. Bars show a ±4-pixel reading allowance. The curves are the authors’ fitted probabilities of any response toward gravity. Overlapping dots prevent reliable recovery of response counts.</figcaption>
+<p>The companion angle tests compare each line with its own 1 g group. At 0.38 g the reported p-values were 0.2162 for Col-0 and 0.08515 for pgm-1. Neither proves equivalence. At 0.166 g only one pgm-1 replicate was visible. The archive provides RNA samples, and the test statistics alone cannot recover mean angles.</p>
+<h3>Ground centrifuge &nbsp; / &nbsp; 1, 2 and 6 g</h3>
+<p>Manzano et al. studied total length in darkness from germination in Col-0 CycB1:GUS seedlings. Their published seedling-length comparisons show why the rotational control matters.</p>
+<div class="scroll"><table><thead><tr><th>Age</th><th>Rotational vs external 1 g</th><th>2 and 6 g vs external</th><th>2 and 6 g vs rotational</th></tr></thead><tbody>
+<tr><td>2 days</td><td>Longer, p &lt; 0.05</td><td>Neither significant</td><td>Neither significant</td></tr>
+<tr><td>4 days</td><td>Longer, p &lt; 0.01</td><td>Both longer, p &lt; 0.01</td><td>Neither significant</td></tr></tbody></table></div>
+<p>Root length showed no significant effect in the authors’ account. Exact bar heights could not be verified. Flight predictions at 1.5 and 2 g remain withheld.</p></section>
+<section id="sources"><div class="eyebrow">05 &nbsp; / &nbsp; Source record</div><h2>Evidence and limits</h2>
+<p>All 108 means come from two related tables in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5748516/">Vandenbrink et al. (2016)</a>. The available manuscript prints three unusually large root SEs and six unclear count fields. We preserved the means and used the median credible root SE for affected simulations only. Counts have no model weight. Runs cannot be separated.</p>
+<p>Destination fractions follow <a href="https://www.nasa.gov/wp-content/uploads/2025/12/acr25-wp-why-moon-and-mars-v2.pdf">NASA’s comparison, page 3</a>. Molecular groupings follow <a href="https://doi.org/10.3389/fpls.2019.01529">Herranz et al. (2019)</a> and NASA <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-251">OSD-251</a>, <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-314">OSD-314</a> and <a href="https://osdr.nasa.gov/bio/repo/data/studies/OSD-480">OSD-480</a>. Orientation readings adapt <a href="https://doi.org/10.1093/plphys/kiag095">Canaday et al. (2026)</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Ground comparisons adapt <a href="https://doi.org/10.1007/s12217-012-9301-1">Manzano et al. (2012)</a> under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
+</section>
+<footer>Release 1.0 · Controlled chamber comparisons only. No independent flight validation, yield projections, long-term survival estimates or habitat safety claims.</footer></main>
+<script>
+for(const b of document.querySelectorAll('button')) b.onclick=()=>{
+ const g=b.dataset.group;
+ document.querySelectorAll('button[data-group="'+g+'"]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
+ document.querySelectorAll('.panel.'+g).forEach(p=>p.hidden=p.dataset.index!==b.dataset.option);
+};
+</script></body></html>

@@ -1,0 +1,7 @@
+source_id,experiment,mission,payload,run,match,endpoint,control,use
+T1,SG1+SG2,ISS increments 35-36 and 41,EMCS,not separable,exact,48 h root increment after 96 h,flight 1 g,fit
+T2,SG1+SG2,ISS increments 35-36 and 41,EMCS,not separable,exact,48 h shoot increment after 96 h,flight 1 g,fit separately
+OSD251,SG1+SG2,ISS CRS-2 and CRS-4,EMCS,regrouped,partial,Ler blue seedling RNA after exposure,flight 1G,interpretation only
+OSD314,SG2+SG3,ISS and ground,EMCS,separate,unmatched,Col-0 six-day seedling RNA red or dark at µg or 0.34 g,ground 1 g,context only
+OSD480,PGP,ISS,EMCS,1-4 in sample sheet,unmatched,Col-0 and pgm-1 tissue RNA with separate angle paper,flight 1 g,separate task
+LDC,Manzano 2012,ground,ESA LDC,2 and 4 days,unmatched,total length from germination in darkness,external and rotational 1 g,apparatus comparison

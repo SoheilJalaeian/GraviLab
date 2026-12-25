@@ -1,0 +1,24 @@
+analysis.yaml
+seed: 5748516
+draws: 1000
+alpha: 1.0
+weight_cap: 4
+correlations: [0, 0.5]
+model_version: "1.0"
+gene_sets:
+  "GO:0009416": response to light stimulus
+  "GO:0071555": cell wall organization
+  "GO:0051301": cell division
+
+folds.yaml
+nominal_g: [0, 0.1, 0.3, 0.5, 0.8, 1]
+held_out: [0.1, 0.3, 0.5, 0.8]
+
+scenarios.yaml
+Orbital: 0
+Moon: 0.166
+Mars: 0.38
+Onboard: 1
+Super-Earth A: 1.5
+Super-Earth B: 2
+

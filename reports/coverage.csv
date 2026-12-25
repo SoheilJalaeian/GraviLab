@@ -1,0 +1,19 @@
+trait,light_schedule,line,0.0,0.1,0.3,0.5,0.8,1.0
+root,Blue,Ler,suspect SE,ok,unclear count / suspect SE,ok,suspect SE,ok
+root,Blue,phyA,ok,ok,ok,ok,ok,ok
+root,Blue,phyB,ok,ok,ok,ok,ok,ok
+root,Red,Ler,ok,ok,ok,ok,unclear count,ok
+root,Red,phyA,ok,ok,ok,ok,ok,ok
+root,Red,phyB,ok,ok,ok,ok,ok,ok
+root,Red then blue,Ler,ok,ok,unclear count,ok,ok,ok
+root,Red then blue,phyA,ok,ok,ok,ok,ok,ok
+root,Red then blue,phyB,ok,ok,ok,ok,ok,ok
+shoot,Blue,Ler,ok,ok,ok,ok,ok,ok
+shoot,Blue,phyA,ok,ok,ok,unclear count,ok,ok
+shoot,Blue,phyB,ok,ok,ok,ok,ok,ok
+shoot,Red,Ler,ok,ok,ok,ok,ok,ok
+shoot,Red,phyA,ok,ok,ok,ok,ok,unclear count
+shoot,Red,phyB,unclear count,ok,ok,ok,ok,ok
+shoot,Red then blue,Ler,ok,ok,ok,ok,ok,ok
+shoot,Red then blue,phyA,ok,ok,ok,ok,ok,ok
+shoot,Red then blue,phyB,ok,ok,ok,ok,ok,ok

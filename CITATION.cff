@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite GraviLab and the original studies listed in data/sources.csv."
+title: "GraviLab: Gravity and seedling growth on the ISS"
+type: software
+authors:
+  - family-names: Jalaeian
+    given-names: Soheil
+repository-code: "https://github.com/SoheilJalaeian/GraviLab"
+version: "1.0.0"
+date-released: "2026-12-24"
+license: MIT

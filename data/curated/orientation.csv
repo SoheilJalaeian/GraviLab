@@ -1,0 +1,23 @@
+line,g,t,df,p,source_id,locator,endpoint,qc,p_recomputed
+pgm-1,0.004,-2.5415,15.924,0.02183,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.02183113817
+pgm-1,0.006,-2.5852,2.8604,0.08544,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.08544574971
+pgm-1,0.011,-3.3776,9.9481,0.007082,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.007082071474
+pgm-1,0.107,-2.4589,10.363,0.03296,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.03296591637
+pgm-1,0.127,-2.3999,9.127,0.03955,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.03954282539
+pgm-1,0.166,NA,NA,NA,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,"camera failure, one visible",NA
+pgm-1,0.29,-3.0322,11.216,0.01117,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.01117447952
+pgm-1,0.38,-1.9209,9.522,0.08515,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.08515113901
+pgm-1,0.526,-1.5072,6.2106,0.1808,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.1808293629
+pgm-1,0.645,-1.6563,4.7006,0.1623,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.1622759784
+pgm-1,0.763,-1.3587,7.543,0.2135,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.2134732834
+Col-0,0.004,-4.8093,21.191,9.2e-05,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,9.199913832e-05
+Col-0,0.006,-2.4492,24.181,0.02194,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.02193565237
+Col-0,0.011,-0.03169,4.5979,0.976,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.9760482698
+Col-0,0.107,0.35217,32.145,0.727,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.7270092284
+Col-0,0.127,-0.15371,15.234,0.8799,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.8798561084
+Col-0,0.166,-0.10147,37.047,0.9197,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.9197245769
+Col-0,0.29,0.11101,44.448,0.9121,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.9121081819
+Col-0,0.38,1.2619,31.757,0.2162,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.2161745371
+Col-0,0.526,1.1174,35.713,0.2713,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.2712843468
+Col-0,0.645,1.4785,35.808,0.148,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.1480174497
+Col-0,0.763,1.3064,37.642,0.1993,S1,Supplementary Table 1,final angle in degrees vs own onboard 1 g after dark gravity treatment,as reported,0.1993429342

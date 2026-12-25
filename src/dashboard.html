@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GraviLab · Seedling growth simulator</title>
+<style>@@dashboard.css@@</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="17" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M7 26C-8 43 38 24 45 14Q47 10 39 11M24 35C23 24 26 20 32 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M23 24C21 15 30 13 35 12C35 20 31 25 23 24M22 25C14 26 12 21 12 17C18 17 22 20 22 25" fill="currentColor"/>
+        <circle cx="38" cy="31" r="4.1" fill="currentColor" stroke="white" stroke-width="1.6"/>
+      </svg>GraviLab
+    </div>
+    <nav aria-label="Dashboard views">
+      <button data-view="simulator" aria-pressed="true"><i data-icon="orbit"></i>Simulator</button>
+      <button data-view="comparison"><i data-icon="bars"></i>Comparison</button>
+      <button data-view="validation"><i data-icon="check"></i>Validation</button>
+    </nav>
+    <a class="report" href="index.html"><i data-icon="book"></i>Research report<i data-icon="upRight"></i></a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="heading row">
+    <div>
+      <h1 id="title">Seedling growth simulator</h1>
+      <p><em>Arabidopsis thaliana</em> <span>·</span> ISS EMCS <span>·</span> 48 h directional light</p>
+    </div>
+    <button id="export" class="primary" title="Export current results as CSV"><i data-icon="download"></i>Export CSV</button>
+  </div>
+  <div id="experiment" class="layout">
+    <aside class="card">
+      <div class="row">
+        <h2><i data-icon="sliders"></i>Parameters</h2>
+        <button id="reset" class="subtle"><i data-icon="reset"></i>Reset</button>
+      </div>
+      <div class="field">
+        <h3 id="destLabel">Destination</h3>
+        <div id="destinations" role="group" aria-labelledby="destLabel"></div>
+      </div>
+      <div class="field">
+        <div class="row">
+          <label for="gravity">Gravity</label>
+          <div class="value"><input id="gravity" type="number" min="0" step="any" required value="0.38" aria-label="Gravity in Earth units">g</div>
+        </div>
+        <input type="range" id="slider" min="0" max="2" step="0.001" value="0.38" aria-label="Gravity from 0 to 2 g">
+        <div class="row ticks"><span>0 g</span><span>1 g</span><span>2 g</span></div>
+      </div>
+      <div class="field">
+        <h3 id="lineLabel">Plant line</h3>
+        <div id="line" class="segments" role="group" aria-labelledby="lineLabel"></div>
+      </div>
+      <div class="field">
+        <h3 id="lightLabel">Light schedule</h3>
+        <div id="light" class="segments" role="group" aria-labelledby="lightLabel"></div>
+      </div>
+      <details id="advanced">
+        <summary>Advanced settings<i data-icon="down"></i></summary>
+        <label for="variant">Sensitivity analysis</label>
+        <select id="variant"></select>
+        <label for="rootModel">Root model</label><select id="rootModel"></select>
+        <label for="shootModel">Shoot model</label><select id="shootModel"></select>
+        <p id="settingsNote"></p>
+        <form id="planetForm">
+          <h3>Calculate gravity</h3>
+          <p>Enter mass and radius in Earth units. Relative gravity equals mass divided by radius squared.</p>
+          <div class="row">
+            <label>Mass<input type="number" id="mass" step="any" min="0" required value="1"></label>
+            <label>Radius<input type="number" id="radius" step="any" min="0" required value="1"></label>
+          </div>
+          <button class="outline">Apply gravity</button>
+          <p id="massResult" role="status"></p>
+        </form>
+      </details>
+      <p id="customNote" hidden></p>
+    </aside>
+
+    <div class="results">
+      <section id="simulator">
+        <div class="scene" aria-label="Scenario illustration and growth results">
+          <canvas id="sky" aria-hidden="true"></canvas>
+          <div class="world" aria-hidden="true"><div id="globe" class="planet"></div></div>
+          <div class="location">
+            <div id="status"></div>
+            <div class="name"><strong id="place"></strong><span id="strength"></span></div>
+          </div>
+          <img class="plant" alt="Illustrative seedling, not to scale" src="data:image/png;base64,@@seedling@@">
+          <button id="motion" aria-label="Pause animation"></button>
+          <div id="readouts" aria-live="polite"></div>
+          <span class="scale">Illustration · Not to scale</span>
+        </div>
+        <div class="card plot">
+          <div class="row chartHead">
+            <h2>Gravity response</h2>
+            <div class="segments compact" id="unit" role="group" aria-label="Chart measure">
+              <button data-unit="mm">Growth (mm)</button><button data-unit="pct">Retained (%)</button>
+            </div>
+          </div>
+          <div class="legend">
+            <button data-trait="root"><b></b>Root</button>
+            <button data-trait="shoot"><b></b>Shoot</button>
+            <span><b></b>Measured</span>
+            <span class="modelKey"><b></b>Model</span>
+            <button id="sweep" title="Animate gravity from the first supported level to 1 g"><i data-icon="play"></i>Play sweep</button>
+          </div>
+          <div class="chart">
+            <svg id="curve" role="img" aria-label="Growth response to nominal gravity"></svg>
+            <div id="tooltip" hidden></div>
+          </div>
+          <div class="caption">Nominal gravity (g)</div>
+          <p id="chartNote"></p>
+        </div>
+        <div class="card panel">
+          <h2>Growth vs. onboard 1 g</h2>
+          <div id="summary"></div>
+          <p class="fine" id="limits"></p>
+        </div>
+      </section>
+      <section id="comparison" hidden>
+        <div class="card panel">
+          <div class="row"><h2>Growth retained by line</h2><span id="compareLabel"></span></div>
+          <p class="fine">The vertical marker shows 100% of each line’s own onboard 1 g measurement. Whiskers show the 95% sensitivity range.</p>
+          <div id="bars"></div>
+          <div id="pairs"></div>
+        </div>
+        <div class="card panel">
+          <h2>All lines under this light</h2>
+          <div id="allLines"></div>
+          <p id="compareNote" class="fine"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section id="validation" hidden>
+    <div class="card panel">
+      <div class="row chartHead"><h2>Held-out gravity levels</h2><select id="testVariant" aria-label="Validation subset"></select></div>
+      <p class="fine">Each fold removes a complete gravity level across all lines and lights. Lower mean absolute error (MAE) indicates a closer prediction. The selected models come from the primary analysis.</p>
+      <div id="scores"></div>
+      <p class="fine">Bias is predicted minus observed growth. Coverage counts omitted means within the 95% sensitivity range. Model selection used the same folds, so this comparison provides no independent validation.</p>
+    </div>
+    <div class="card panel" id="methods"></div>
+  </section>
+  <footer><i data-icon="info"></i><span>All measurements come from ISS seedlings. Planetary scenarios use nominal gravity and do not predict survival or adaptation on a planetary surface. Zero represents orbital microgravity (µg).</span></footer>
+</main>
+<script id="payload" type="application/json">@@data@@</script>
+<script>@@dashboard.js@@</script>
+</body>
+</html>

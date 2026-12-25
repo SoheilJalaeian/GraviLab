@@ -1,0 +1,18 @@
+Source Name,Sample Name,Characteristics[Organism],Characteristics[ecotype],Characteristics[Material Type],Factor Value[Spaceflight],Factor Value[Altered Gravity],Factor Value[Light]
+21H5_WT_RED_1g_R1,21H5_WT_RED_Col0_1g_Rep1,Arabidopsis thaliana,Col-0,Seedlings,Ground Control,1G on Earth,Red Light Treatment
+22A6_WT_RED_1g_R2,22A6_WT_RED_Col0_1g_Rep2,Arabidopsis thaliana,Col-0,Seedlings,Ground Control,1G on Earth,Red Light Treatment
+23B6_WT_RED_1g_R3,23B6_WT_RED_Col0_1g_Rep3,Arabidopsis thaliana,Col-0,Seedlings,Ground Control,1G on Earth,Red Light Treatment
+30H7_WT_DARK_1g_R1,30H7_WT_DARK_Col0_1g_Rep1,Arabidopsis thaliana,Col-0,Seedlings,Ground Control,1G on Earth,Dark Treatment
+31A8_WT_DARK_1g_R2,31A8_WT_DARK_Col0_1g_Rep2,Arabidopsis thaliana,Col-0,Seedlings,Ground Control,1G on Earth,Dark Treatment
+32B8_WT_DARK_1g_R3,32B8_WT_DARK_Col0_1g_Rep3,Arabidopsis thaliana,Col-0,Seedlings,Ground Control,1G on Earth,Dark Treatment
+05G4_WT_RED_03g_R1,05G4_WT_RED_Col0_03g_Rep1,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,0.34G by centrifugation,Red Light Treatment
+06H4_WT_RED_03g_R2,06H4_WT_RED_Col0_03g_Rep2,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,0.34G by centrifugation,Red Light Treatment
+07A5_WT_RED_03g_R3,07A5_WT_RED_Col0_03g_Rep3,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,0.34G by centrifugation,Red Light Treatment
+13I4_WT_DARK_03g_R1,13I4_WT_DARK_Col0_03g_Rep1,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,0.34G by centrifugation,Dark Treatment
+14J4_WT_DARK_03g_R2,14J4_WT_DARK_Col0_03g_Rep2,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,0.34G by centrifugation,Dark Treatment
+15A7_WT_DARK_03g_R3,15A7_WT_DARK_Col0_03g_Rep3,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,0.34G by centrifugation,Dark Treatment
+JBA1_WT_DARK_0g_R1,JBA1_WT_DARK_Col0_0g_Rep1,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,uG,Dark Treatment
+JBB1_WT_DARK_0g_R2,JBB1_WT_DARK_Col0_0g_Rep2,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,uG,Dark Treatment
+JBH2_WT_RED_0g_R1,JBH2_WT_RED_Col0_0g_Rep1,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,uG,Red Light Treatment
+JBA3_WT_RED_0g_R2,JBA3_WT_RED_Col0_0g_Rep2,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,uG,Red Light Treatment
+JBB3_WT_RED_0g_R3,JBB3_WT_RED_Col0_0g_Rep3,Arabidopsis thaliana,Col-0,Seedlings,Space Flight,uG,Red Light Treatment

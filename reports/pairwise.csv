@@ -1,0 +1,289 @@
+trait,scenario,light_schedule,variant,left,right,difference_low_pp,difference_high_pp,median_pp,closer
+root,Moon,Blue,primary,Ler,phyA,-62.38189234,25.8951245,-8.68085993,unresolved
+root,Moon,Blue,primary,Ler,phyB,-153.1452788,15.85929739,-35.79620795,unresolved
+root,Moon,Blue,primary,phyA,phyB,-144.7252805,44.76889513,-24.286543,unresolved
+root,Moon,Red,primary,Ler,phyA,-106.9022867,-9.766038609,-49.33542671,Ler
+root,Moon,Red,primary,Ler,phyB,-30.54485517,13.98632373,-5.56209899,unresolved
+root,Moon,Red,primary,phyA,phyB,0.1123329522,102.6259069,43.87049342,phyB
+root,Moon,Red then blue,primary,Ler,phyA,-3.070470991,102.8598068,38.35785651,unresolved
+root,Moon,Red then blue,primary,Ler,phyB,-248.3569969,12.97915791,-89.49796216,unresolved
+root,Moon,Red then blue,primary,phyA,phyB,-285.089421,-40.3738189,-129.3512898,phyA
+root,Mars,Blue,primary,Ler,phyA,-13.12832126,76.21987444,34.70114116,unresolved
+root,Mars,Blue,primary,Ler,phyB,-145.5715767,56.13574926,-13.7710172,unresolved
+root,Mars,Blue,primary,phyA,phyB,-176.085254,18.35331082,-46.4647776,unresolved
+root,Mars,Red,primary,Ler,phyA,-91.40371327,-2.795094323,-37.60146146,Ler
+root,Mars,Red,primary,Ler,phyB,-63.71058521,-2.89146088,-32.43954203,Ler
+root,Mars,Red,primary,phyA,phyB,-40.32401469,64.53586253,5.91709612,unresolved
+root,Mars,Red then blue,primary,Ler,phyA,-19.07242177,123.4336014,43.21348052,unresolved
+root,Mars,Red then blue,primary,Ler,phyB,-99.28263357,102.9625959,17.98964289,unresolved
+root,Mars,Red then blue,primary,phyA,phyB,-129.37546,40.28873931,-23.79878537,unresolved
+root,Moon,Blue,correlated,Ler,phyA,-47.13606352,15.79628739,-9.373643374,unresolved
+root,Moon,Blue,correlated,Ler,phyB,-122.871195,3.748101973,-38.26973022,unresolved
+root,Moon,Blue,correlated,phyA,phyB,-109.9254343,23.44309752,-26.9224326,unresolved
+root,Moon,Red,correlated,Ler,phyA,-90.39729581,-22.6239993,-51.60148368,Ler
+root,Moon,Red,correlated,Ler,phyB,-24.51443261,9.788077495,-6.074764018,unresolved
+root,Moon,Red,correlated,phyA,phyB,12.17783045,87.09018245,45.51326133,phyB
+root,Moon,Red then blue,correlated,Ler,phyA,10.21150066,82.57669981,41.24622035,phyA
+root,Moon,Red then blue,correlated,Ler,phyB,-194.714837,-7.919856281,-89.91239388,Ler
+root,Moon,Red then blue,correlated,phyA,phyB,-236.3230005,-62.71465405,-133.0203921,phyA
+root,Mars,Blue,correlated,Ler,phyA,3.193241741,66.67687372,38.44209818,phyA
+root,Mars,Blue,correlated,Ler,phyB,-108.9797465,39.06482613,-13.79014593,unresolved
+root,Mars,Blue,correlated,phyA,phyB,-148.9084082,-0.5837787824,-51.75298038,phyA
+root,Mars,Red,correlated,Ler,phyA,-76.86645078,-13.00225589,-39.07276382,Ler
+root,Mars,Red,correlated,Ler,phyB,-54.73839386,-12.43755472,-33.61816889,Ler
+root,Mars,Red,correlated,phyA,phyB,-27.68087993,48.87614675,5.795439679,unresolved
+root,Mars,Red then blue,correlated,Ler,phyA,-1.219482657,101.4370952,43.75838363,unresolved
+root,Mars,Red then blue,correlated,Ler,phyB,-58.7283425,83.90998996,19.34888132,unresolved
+root,Mars,Red then blue,correlated,phyA,phyB,-93.62664371,27.49128539,-23.53811351,unresolved
+root,Moon,Blue,double_SE,Ler,phyA,-63.45691236,29.14500191,-7.118491628,unresolved
+root,Moon,Blue,double_SE,Ler,phyB,-151.6288628,20.44608362,-34.28953832,unresolved
+root,Moon,Blue,double_SE,phyA,phyB,-144.7252805,44.76889513,-24.286543,unresolved
+root,Moon,Red,double_SE,Ler,phyA,-106.9022867,-9.766038609,-49.33542671,Ler
+root,Moon,Red,double_SE,Ler,phyB,-30.54485517,13.98632373,-5.56209899,unresolved
+root,Moon,Red,double_SE,phyA,phyB,0.1123329522,102.6259069,43.87049342,phyB
+root,Moon,Red then blue,double_SE,Ler,phyA,-3.070470991,102.8598068,38.35785651,unresolved
+root,Moon,Red then blue,double_SE,Ler,phyB,-248.3569969,12.97915791,-89.49796216,unresolved
+root,Moon,Red then blue,double_SE,phyA,phyB,-285.089421,-40.3738189,-129.3512898,phyA
+root,Mars,Blue,double_SE,Ler,phyA,-20.70579747,86.7867512,33.66698624,unresolved
+root,Mars,Blue,double_SE,Ler,phyB,-148.8051993,63.74910916,-14.91699285,unresolved
+root,Mars,Blue,double_SE,phyA,phyB,-176.085254,18.35331082,-46.4647776,unresolved
+root,Mars,Red,double_SE,Ler,phyA,-91.40371327,-2.795094323,-37.60146146,Ler
+root,Mars,Red,double_SE,Ler,phyB,-63.71058521,-2.89146088,-32.43954203,Ler
+root,Mars,Red,double_SE,phyA,phyB,-40.32401469,64.53586253,5.91709612,unresolved
+root,Mars,Red then blue,double_SE,Ler,phyA,-19.07242177,123.4336014,43.21348052,unresolved
+root,Mars,Red then blue,double_SE,Ler,phyB,-99.28263357,102.9625959,17.98964289,unresolved
+root,Mars,Red then blue,double_SE,phyA,phyB,-129.37546,40.28873931,-23.79878537,unresolved
+root,Moon,Blue,verified,Ler,phyA,-64.73719611,31.15108776,-7.305010079,unresolved
+root,Moon,Blue,verified,Ler,phyB,-156.2195331,22.49788797,-32.33357344,unresolved
+root,Moon,Blue,verified,phyA,phyB,-144.7252805,44.76889513,-24.286543,unresolved
+root,Moon,Red,verified,Ler,phyA,-106.9022867,-9.766038609,-49.33542671,Ler
+root,Moon,Red,verified,Ler,phyB,-30.54485517,13.98632373,-5.56209899,unresolved
+root,Moon,Red,verified,phyA,phyB,0.1123329522,102.6259069,43.87049342,phyB
+root,Moon,Red then blue,verified,Ler,phyA,-3.070470991,102.8598068,38.35785651,unresolved
+root,Moon,Red then blue,verified,Ler,phyB,-248.3569969,12.97915791,-89.49796216,unresolved
+root,Moon,Red then blue,verified,phyA,phyB,-285.089421,-40.3738189,-129.3512898,phyA
+root,Mars,Blue,verified,Ler,phyA,-6.592883098,89.09948125,44.01794724,unresolved
+root,Mars,Blue,verified,Ler,phyB,-130.6174007,62.56509265,-4.087667674,unresolved
+root,Mars,Blue,verified,phyA,phyB,-176.085254,18.35331082,-46.4647776,unresolved
+root,Mars,Red,verified,Ler,phyA,-91.40371327,-2.795094323,-37.60146146,Ler
+root,Mars,Red,verified,Ler,phyB,-63.71058521,-2.89146088,-32.43954203,Ler
+root,Mars,Red,verified,phyA,phyB,-40.32401469,64.53586253,5.91709612,unresolved
+root,Mars,Red then blue,verified,Ler,phyA,-19.07242177,123.4336014,43.21348052,unresolved
+root,Mars,Red then blue,verified,Ler,phyB,-99.28263357,102.9625959,17.98964289,unresolved
+root,Mars,Red then blue,verified,phyA,phyB,-129.37546,40.28873931,-23.79878537,unresolved
+root,Moon,Blue,weighted,Ler,phyA,-64.73719611,31.15108776,-7.305010079,unresolved
+root,Moon,Blue,weighted,Ler,phyB,-156.2195331,22.49788797,-32.33357344,unresolved
+root,Moon,Blue,weighted,phyA,phyB,-144.7252805,44.76889513,-24.286543,unresolved
+root,Moon,Red,weighted,Ler,phyA,-106.9022867,-9.766038609,-49.33542671,Ler
+root,Moon,Red,weighted,Ler,phyB,-30.54485517,13.98632373,-5.56209899,unresolved
+root,Moon,Red,weighted,phyA,phyB,0.1123329522,102.6259069,43.87049342,phyB
+root,Moon,Red then blue,weighted,Ler,phyA,-3.070470991,102.8598068,38.35785651,unresolved
+root,Moon,Red then blue,weighted,Ler,phyB,-248.3569969,12.97915791,-89.49796216,unresolved
+root,Moon,Red then blue,weighted,phyA,phyB,-285.089421,-40.3738189,-129.3512898,phyA
+root,Mars,Blue,weighted,Ler,phyA,-6.592883098,89.09948125,44.01794724,unresolved
+root,Mars,Blue,weighted,Ler,phyB,-130.6174007,62.56509265,-4.087667674,unresolved
+root,Mars,Blue,weighted,phyA,phyB,-176.085254,18.35331082,-46.4647776,unresolved
+root,Mars,Red,weighted,Ler,phyA,-91.40371327,-2.795094323,-37.60146146,Ler
+root,Mars,Red,weighted,Ler,phyB,-63.71058521,-2.89146088,-32.43954203,Ler
+root,Mars,Red,weighted,phyA,phyB,-40.32401469,64.53586253,5.91709612,unresolved
+root,Mars,Red then blue,weighted,Ler,phyA,-19.07242177,123.4336014,43.21348052,unresolved
+root,Mars,Red then blue,weighted,Ler,phyB,-99.28263357,102.9625959,17.98964289,unresolved
+root,Mars,Red then blue,weighted,phyA,phyB,-129.37546,40.28873931,-23.79878537,unresolved
+root,Moon,Blue,no_micro,Ler,phyA,-62.38189234,25.8951245,-8.68085993,unresolved
+root,Moon,Blue,no_micro,Ler,phyB,-153.1452788,15.85929739,-35.79620795,unresolved
+root,Moon,Blue,no_micro,phyA,phyB,-144.7252805,44.76889513,-24.286543,unresolved
+root,Moon,Red,no_micro,Ler,phyA,-106.9022867,-9.766038609,-49.33542671,Ler
+root,Moon,Red,no_micro,Ler,phyB,-30.54485517,13.98632373,-5.56209899,unresolved
+root,Moon,Red,no_micro,phyA,phyB,0.1123329522,102.6259069,43.87049342,phyB
+root,Moon,Red then blue,no_micro,Ler,phyA,-3.070470991,102.8598068,38.35785651,unresolved
+root,Moon,Red then blue,no_micro,Ler,phyB,-248.3569969,12.97915791,-89.49796216,unresolved
+root,Moon,Red then blue,no_micro,phyA,phyB,-285.089421,-40.3738189,-129.3512898,phyA
+root,Mars,Blue,no_micro,Ler,phyA,-13.12832126,76.21987444,34.70114116,unresolved
+root,Mars,Blue,no_micro,Ler,phyB,-145.5715767,56.13574926,-13.7710172,unresolved
+root,Mars,Blue,no_micro,phyA,phyB,-176.085254,18.35331082,-46.4647776,unresolved
+root,Mars,Red,no_micro,Ler,phyA,-91.40371327,-2.795094323,-37.60146146,Ler
+root,Mars,Red,no_micro,Ler,phyB,-63.71058521,-2.89146088,-32.43954203,Ler
+root,Mars,Red,no_micro,phyA,phyB,-40.32401469,64.53586253,5.91709612,unresolved
+root,Mars,Red then blue,no_micro,Ler,phyA,-19.07242177,123.4336014,43.21348052,unresolved
+root,Mars,Red then blue,no_micro,Ler,phyB,-99.28263357,102.9625959,17.98964289,unresolved
+root,Mars,Red then blue,no_micro,phyA,phyB,-129.37546,40.28873931,-23.79878537,unresolved
+root,Moon,Blue,g_minus5,Ler,phyA,-59.39762093,25.49556863,-6.92407951,unresolved
+root,Moon,Blue,g_minus5,Ler,phyB,-153.3589524,16.11220118,-36.45406451,unresolved
+root,Moon,Blue,g_minus5,phyA,phyB,-142.6983665,39.74439904,-27.25614632,unresolved
+root,Moon,Red,g_minus5,Ler,phyA,-102.6634787,-8.222044076,-46.43363287,Ler
+root,Moon,Red,g_minus5,Ler,phyB,-29.33725891,13.75535096,-5.083319887,unresolved
+root,Moon,Red,g_minus5,phyA,phyB,-1.422312447,99.47650193,41.03048084,unresolved
+root,Moon,Red then blue,g_minus5,Ler,phyA,-2.718362848,104.0299558,39.21134026,unresolved
+root,Moon,Red then blue,g_minus5,Ler,phyB,-237.3297675,17.52978852,-82.23934755,unresolved
+root,Moon,Red then blue,g_minus5,phyA,phyB,-273.2634128,-39.651374,-122.8003989,phyA
+root,Mars,Blue,g_minus5,Ler,phyA,-17.30750332,82.59766165,38.60567905,unresolved
+root,Mars,Blue,g_minus5,Ler,phyB,-143.3848126,61.21798899,-6.515899998,unresolved
+root,Mars,Blue,g_minus5,phyA,phyB,-170.8267582,25.95751373,-44.31729354,unresolved
+root,Mars,Red,g_minus5,Ler,phyA,-101.4595853,-5.541922745,-44.40459863,Ler
+root,Mars,Red,g_minus5,Ler,phyB,-72.45153184,-8.700856635,-40.69986989,Ler
+root,Mars,Red,g_minus5,phyA,phyB,-42.91906055,68.23508001,5.024622754,unresolved
+root,Mars,Red then blue,g_minus5,Ler,phyA,-22.17755242,119.9437529,39.60898897,unresolved
+root,Mars,Red then blue,g_minus5,Ler,phyB,-104.8780202,105.7213142,16.14119555,unresolved
+root,Mars,Red then blue,g_minus5,phyA,phyB,-138.3918085,45.43500352,-23.66423492,unresolved
+root,Moon,Blue,g_plus5,Ler,phyA,-65.13411372,22.99333526,-10.2270551,unresolved
+root,Moon,Blue,g_plus5,Ler,phyB,-152.6731709,15.99484206,-35.34830388,unresolved
+root,Moon,Blue,g_plus5,phyA,phyB,-145.6918523,47.86529016,-21.68282395,unresolved
+root,Moon,Red,g_plus5,Ler,phyA,-110.8355452,-11.83717578,-52.02698086,Ler
+root,Moon,Red,g_plus5,Ler,phyB,-31.92286309,14.52160081,-5.937374714,unresolved
+root,Moon,Red,g_plus5,phyA,phyB,1.407008286,106.0881253,45.98020852,phyB
+root,Moon,Red then blue,g_plus5,Ler,phyA,-3.366679747,102.7751048,37.72835878,unresolved
+root,Moon,Red then blue,g_plus5,Ler,phyB,-262.3722096,12.09584957,-96.47914531,unresolved
+root,Moon,Red then blue,g_plus5,phyA,phyB,-297.2684086,-45.93991024,-136.0768497,phyA
+root,Mars,Blue,g_plus5,Ler,phyA,-14.93257649,71.22365818,29.41550117,unresolved
+root,Mars,Blue,g_plus5,Ler,phyB,-151.7336252,49.59621956,-19.55377874,unresolved
+root,Mars,Blue,g_plus5,phyA,phyB,-177.3766729,15.71118424,-47.51808213,unresolved
+root,Mars,Red,g_plus5,Ler,phyA,-82.12032434,0.7556960973,-30.96575862,unresolved
+root,Mars,Red,g_plus5,Ler,phyB,-53.48564936,2.503846359,-24.39555319,unresolved
+root,Mars,Red,g_plus5,phyA,phyB,-37.47413026,61.86867689,7.189047565,unresolved
+root,Mars,Red then blue,g_plus5,Ler,phyA,-16.78818532,126.0048082,45.24716417,unresolved
+root,Mars,Red then blue,g_plus5,Ler,phyB,-88.64122603,103.5063225,20.17002815,unresolved
+root,Mars,Red then blue,g_plus5,phyA,phyB,-123.7732195,37.69176515,-23.97025229,unresolved
+shoot,Moon,Blue,primary,Ler,phyA,-18.56092115,84.60011449,16.70449219,unresolved
+shoot,Moon,Blue,primary,Ler,phyB,-192.9024191,29.80307622,-54.45499486,unresolved
+shoot,Moon,Blue,primary,phyA,phyB,-218.7927531,-14.1410232,-73.92287044,phyA
+shoot,Moon,Red,primary,Ler,phyA,-55.16810154,26.30732146,-16.07428644,unresolved
+shoot,Moon,Red,primary,Ler,phyB,-18.51546907,54.56765983,14.58310161,unresolved
+shoot,Moon,Red,primary,phyA,phyB,-2.012268705,69.52444821,29.86977092,unresolved
+shoot,Moon,Red then blue,primary,Ler,phyA,-61.94484098,16.50950372,-13.5285934,unresolved
+shoot,Moon,Red then blue,primary,Ler,phyB,-126.2622503,-5.105216072,-52.92860351,Ler
+shoot,Moon,Red then blue,primary,phyA,phyB,-119.4541299,18.83123212,-37.65861983,unresolved
+shoot,Mars,Blue,primary,Ler,phyA,-15.02353206,93.35518515,21.79614077,unresolved
+shoot,Mars,Blue,primary,Ler,phyB,-197.7005346,32.21691976,-55.75254587,unresolved
+shoot,Mars,Blue,primary,phyA,phyB,-227.6553245,-18.93282809,-79.04167895,phyA
+shoot,Mars,Red,primary,Ler,phyA,-57.34519238,27.5708385,-16.14688919,unresolved
+shoot,Mars,Red,primary,Ler,phyB,-18.4688686,57.01566994,15.89465553,unresolved
+shoot,Mars,Red,primary,phyA,phyB,-1.590130897,72.82195829,31.61781894,unresolved
+shoot,Mars,Red then blue,primary,Ler,phyA,-70.61922121,13.19238677,-20.05433972,unresolved
+shoot,Mars,Red then blue,primary,Ler,phyB,-137.1102254,-11.44973131,-59.86046044,Ler
+shoot,Mars,Red then blue,primary,phyA,phyB,-121.502516,19.28731421,-38.05615773,unresolved
+shoot,Moon,Blue,correlated,Ler,phyA,-12.8011687,78.82401239,19.17881898,unresolved
+shoot,Moon,Blue,correlated,Ler,phyB,-178.160799,16.99986525,-58.50653817,unresolved
+shoot,Moon,Blue,correlated,phyA,phyB,-189.8524283,-27.61311266,-77.10323396,phyA
+shoot,Moon,Red,correlated,Ler,phyA,-52.78154389,22.79404091,-16.27625901,unresolved
+shoot,Moon,Red,correlated,Ler,phyB,-18.83964843,49.54792693,15.58906648,unresolved
+shoot,Moon,Red,correlated,phyA,phyB,-2.054258698,66.86982964,30.99315382,unresolved
+shoot,Moon,Red then blue,correlated,Ler,phyA,-53.1045774,13.74433997,-14.00952409,unresolved
+shoot,Moon,Red then blue,correlated,Ler,phyB,-113.765042,-15.92819949,-52.70848238,Ler
+shoot,Moon,Red then blue,correlated,phyA,phyB,-114.5352442,14.62339922,-37.44064113,unresolved
+shoot,Mars,Blue,correlated,Ler,phyA,-10.97104915,83.08124755,24.29923931,unresolved
+shoot,Mars,Blue,correlated,Ler,phyB,-185.7885681,19.01069294,-59.75030455,unresolved
+shoot,Mars,Blue,correlated,phyA,phyB,-197.3123435,-29.28618146,-82.86494319,phyA
+shoot,Mars,Red,correlated,Ler,phyA,-53.9157788,24.45188018,-16.24011743,unresolved
+shoot,Mars,Red,correlated,Ler,phyB,-17.89220839,53.94889991,17.12847691,unresolved
+shoot,Mars,Red,correlated,phyA,phyB,-1.952746979,70.99447987,32.8770698,unresolved
+shoot,Mars,Red then blue,correlated,Ler,phyA,-61.59424123,9.596029373,-20.57167832,unresolved
+shoot,Mars,Red then blue,correlated,Ler,phyB,-123.0758409,-22.01704412,-61.07689457,Ler
+shoot,Mars,Red then blue,correlated,phyA,phyB,-117.6137342,14.74811572,-38.63573259,unresolved
+shoot,Moon,Blue,double_SE,Ler,phyA,-18.56092115,84.60011449,16.70449219,unresolved
+shoot,Moon,Blue,double_SE,Ler,phyB,-192.9024191,29.80307622,-54.45499486,unresolved
+shoot,Moon,Blue,double_SE,phyA,phyB,-218.7927531,-14.1410232,-73.92287044,phyA
+shoot,Moon,Red,double_SE,Ler,phyA,-55.16810154,26.30732146,-16.07428644,unresolved
+shoot,Moon,Red,double_SE,Ler,phyB,-18.51546907,54.56765983,14.58310161,unresolved
+shoot,Moon,Red,double_SE,phyA,phyB,-2.012268705,69.52444821,29.86977092,unresolved
+shoot,Moon,Red then blue,double_SE,Ler,phyA,-61.94484098,16.50950372,-13.5285934,unresolved
+shoot,Moon,Red then blue,double_SE,Ler,phyB,-126.2622503,-5.105216072,-52.92860351,Ler
+shoot,Moon,Red then blue,double_SE,phyA,phyB,-119.4541299,18.83123212,-37.65861983,unresolved
+shoot,Mars,Blue,double_SE,Ler,phyA,-15.02353206,93.35518515,21.79614077,unresolved
+shoot,Mars,Blue,double_SE,Ler,phyB,-197.7005346,32.21691976,-55.75254587,unresolved
+shoot,Mars,Blue,double_SE,phyA,phyB,-227.6553245,-18.93282809,-79.04167895,phyA
+shoot,Mars,Red,double_SE,Ler,phyA,-57.34519238,27.5708385,-16.14688919,unresolved
+shoot,Mars,Red,double_SE,Ler,phyB,-18.4688686,57.01566994,15.89465553,unresolved
+shoot,Mars,Red,double_SE,phyA,phyB,-1.590130897,72.82195829,31.61781894,unresolved
+shoot,Mars,Red then blue,double_SE,Ler,phyA,-70.61922121,13.19238677,-20.05433972,unresolved
+shoot,Mars,Red then blue,double_SE,Ler,phyB,-137.1102254,-11.44973131,-59.86046044,Ler
+shoot,Mars,Red then blue,double_SE,phyA,phyB,-121.502516,19.28731421,-38.05615773,unresolved
+shoot,Moon,Blue,verified,Ler,phyA,-18.56092115,84.60011449,16.70449219,unresolved
+shoot,Moon,Blue,verified,Ler,phyB,-192.9024191,29.80307622,-54.45499486,unresolved
+shoot,Moon,Blue,verified,phyA,phyB,-218.7927531,-14.1410232,-73.92287044,phyA
+shoot,Moon,Red,verified,Ler,phyA,-55.16810154,26.30732146,-16.07428644,unresolved
+shoot,Moon,Red,verified,Ler,phyB,-18.51546907,54.56765983,14.58310161,unresolved
+shoot,Moon,Red,verified,phyA,phyB,-2.012268705,69.52444821,29.86977092,unresolved
+shoot,Moon,Red then blue,verified,Ler,phyA,-61.94484098,16.50950372,-13.5285934,unresolved
+shoot,Moon,Red then blue,verified,Ler,phyB,-126.2622503,-5.105216072,-52.92860351,Ler
+shoot,Moon,Red then blue,verified,phyA,phyB,-119.4541299,18.83123212,-37.65861983,unresolved
+shoot,Mars,Blue,verified,Ler,phyA,-15.02353206,93.35518515,21.79614077,unresolved
+shoot,Mars,Blue,verified,Ler,phyB,-197.7005346,32.21691976,-55.75254587,unresolved
+shoot,Mars,Blue,verified,phyA,phyB,-227.6553245,-18.93282809,-79.04167895,phyA
+shoot,Mars,Red,verified,Ler,phyA,-57.34519238,27.5708385,-16.14688919,unresolved
+shoot,Mars,Red,verified,Ler,phyB,-18.4688686,57.01566994,15.89465553,unresolved
+shoot,Mars,Red,verified,phyA,phyB,-1.590130897,72.82195829,31.61781894,unresolved
+shoot,Mars,Red then blue,verified,Ler,phyA,-70.61922121,13.19238677,-20.05433972,unresolved
+shoot,Mars,Red then blue,verified,Ler,phyB,-137.1102254,-11.44973131,-59.86046044,Ler
+shoot,Mars,Red then blue,verified,phyA,phyB,-121.502516,19.28731421,-38.05615773,unresolved
+shoot,Moon,Blue,weighted,Ler,phyA,-23.91710545,76.44433703,10.17112293,unresolved
+shoot,Moon,Blue,weighted,Ler,phyB,-196.7085008,26.3622831,-59.89874599,unresolved
+shoot,Moon,Blue,weighted,phyA,phyB,-214.5520578,-13.74943462,-71.19500136,phyA
+shoot,Moon,Red,weighted,Ler,phyA,-30.69012955,35.45671156,1.495533114,unresolved
+shoot,Moon,Red,weighted,Ler,phyB,-21.27693688,45.30281662,9.796104769,unresolved
+shoot,Moon,Red,weighted,phyA,phyB,-18.95228165,37.98734513,8.114402114,unresolved
+shoot,Moon,Red then blue,weighted,Ler,phyA,-15.71322878,38.46952139,20.17698766,unresolved
+shoot,Moon,Red then blue,weighted,Ler,phyB,-98.93314045,6.662131626,-34.24055393,unresolved
+shoot,Moon,Red then blue,weighted,phyA,phyB,-120.8591555,-5.499165055,-51.26674886,phyA
+shoot,Mars,Blue,weighted,Ler,phyA,-18.44360428,84.6576266,17.498384,unresolved
+shoot,Mars,Blue,weighted,Ler,phyB,-201.904964,27.65460665,-61.04475723,unresolved
+shoot,Mars,Blue,weighted,phyA,phyB,-222.094545,-21.24110087,-79.50656593,phyA
+shoot,Mars,Red,weighted,Ler,phyA,-32.26909034,36.89674626,1.548981715,unresolved
+shoot,Mars,Red,weighted,Ler,phyB,-21.04103912,48.76760374,11.65658616,unresolved
+shoot,Mars,Red,weighted,phyA,phyB,-18.70676935,41.59493679,10.10416939,unresolved
+shoot,Mars,Red then blue,weighted,Ler,phyA,-25.81166591,34.68855441,13.30690085,unresolved
+shoot,Mars,Red then blue,weighted,Ler,phyB,-110.4712474,1.353172676,-42.69133758,unresolved
+shoot,Mars,Red then blue,weighted,phyA,phyB,-127.5104356,-5.434982929,-53.50783055,phyA
+shoot,Moon,Blue,no_micro,Ler,phyA,-19.23289158,82.43811477,16.93381388,unresolved
+shoot,Moon,Blue,no_micro,Ler,phyB,-180.5606448,33.39956148,-49.941641,unresolved
+shoot,Moon,Blue,no_micro,phyA,phyB,-201.7962404,-10.91352446,-68.4325604,phyA
+shoot,Moon,Red,no_micro,Ler,phyA,-53.94899714,25.72955602,-14.9594592,unresolved
+shoot,Moon,Red,no_micro,Ler,phyB,-14.18573832,52.45390923,15.71358219,unresolved
+shoot,Moon,Red,no_micro,phyA,phyB,0.06739195067,68.23323094,31.10299006,phyB
+shoot,Moon,Red then blue,no_micro,Ler,phyA,-45.25210421,28.98413029,-0.7552771694,unresolved
+shoot,Moon,Red then blue,no_micro,Ler,phyB,-105.8204949,8.871640482,-35.06988969,unresolved
+shoot,Moon,Red then blue,no_micro,phyA,phyB,-106.3680884,19.83417208,-32.46082895,unresolved
+shoot,Mars,Blue,no_micro,Ler,phyA,-13.59138561,96.0164847,25.64685271,unresolved
+shoot,Mars,Blue,no_micro,Ler,phyB,-191.6824653,37.07124974,-52.67226016,unresolved
+shoot,Mars,Blue,no_micro,phyA,phyB,-227.985768,-18.68646369,-78.73792261,phyA
+shoot,Mars,Red,no_micro,Ler,phyA,-58.50717911,28.43344076,-14.76852769,unresolved
+shoot,Mars,Red,no_micro,Ler,phyB,-14.73600013,61.53728205,20.06794494,unresolved
+shoot,Mars,Red,no_micro,phyA,phyB,1.282138524,75.40396413,35.18213722,phyB
+shoot,Mars,Red then blue,no_micro,Ler,phyA,-65.21836747,17.47113563,-13.97468348,unresolved
+shoot,Mars,Red then blue,no_micro,Ler,phyB,-125.374789,-2.425126747,-50.22855233,Ler
+shoot,Mars,Red then blue,no_micro,phyA,phyB,-111.6688704,22.30257351,-34.12314222,unresolved
+shoot,Moon,Blue,g_minus5,Ler,phyA,-18.38085632,84.95019724,17.12796888,unresolved
+shoot,Moon,Blue,g_minus5,Ler,phyB,-193.3700668,29.92523354,-54.56737503,unresolved
+shoot,Moon,Blue,g_minus5,phyA,phyB,-219.412141,-14.34038424,-74.10387991,phyA
+shoot,Moon,Red,g_minus5,Ler,phyA,-55.43206507,26.36745341,-16.05493875,unresolved
+shoot,Moon,Red,g_minus5,Ler,phyB,-18.51927766,54.69310492,14.66418941,unresolved
+shoot,Moon,Red,g_minus5,phyA,phyB,-1.998123251,69.65249559,30.05716285,unresolved
+shoot,Moon,Red then blue,g_minus5,Ler,phyA,-62.5018321,16.36499635,-13.84169491,unresolved
+shoot,Moon,Red then blue,g_minus5,Ler,phyB,-126.8273744,-5.998007253,-53.41937464,Ler
+shoot,Moon,Red then blue,g_minus5,phyA,phyB,-119.6398808,18.86044462,-37.67731351,unresolved
+shoot,Mars,Blue,g_minus5,Ler,phyA,-14.82629056,93.40664707,21.98184087,unresolved
+shoot,Mars,Blue,g_minus5,Ler,phyB,-197.3474033,32.29169591,-55.75508554,unresolved
+shoot,Mars,Blue,g_minus5,phyA,phyB,-228.0631064,-18.97135856,-79.27395698,phyA
+shoot,Mars,Red,g_minus5,Ler,phyA,-57.35073546,27.7520738,-16.16128051,unresolved
+shoot,Mars,Red,g_minus5,Ler,phyB,-18.46120535,57.19165586,15.95580954,unresolved
+shoot,Mars,Red,g_minus5,phyA,phyB,-1.591119191,72.94466823,31.69265561,unresolved
+shoot,Mars,Red then blue,g_minus5,Ler,phyA,-71.11679206,12.88544821,-20.22805561,unresolved
+shoot,Mars,Red then blue,g_minus5,Ler,phyB,-137.8952363,-11.32361497,-60.34788587,Ler
+shoot,Mars,Red then blue,g_minus5,phyA,phyB,-121.7585604,19.3142572,-38.05991378,unresolved
+shoot,Moon,Blue,g_plus5,Ler,phyA,-18.94917568,84.11302045,16.30696972,unresolved
+shoot,Moon,Blue,g_plus5,Ler,phyB,-192.3242575,29.67383945,-54.39467846,unresolved
+shoot,Moon,Blue,g_plus5,phyA,phyB,-217.4929781,-13.66765361,-73.26762582,phyA
+shoot,Moon,Red,g_plus5,Ler,phyA,-54.774455,26.22378153,-16.06139545,unresolved
+shoot,Moon,Red,g_plus5,Ler,phyB,-18.45239531,54.3815428,14.46572643,unresolved
+shoot,Moon,Red,g_plus5,phyA,phyB,-2.031594111,69.34559077,29.72698278,unresolved
+shoot,Moon,Red then blue,g_plus5,Ler,phyA,-61.24700077,16.87140079,-13.05936495,unresolved
+shoot,Moon,Red then blue,g_plus5,Ler,phyB,-125.5456185,-4.545894551,-52.3201984,Ler
+shoot,Moon,Red then blue,g_plus5,phyA,phyB,-119.2153852,18.7930464,-37.62237078,unresolved
+shoot,Mars,Blue,g_plus5,Ler,phyA,-15.33607933,93.00714998,21.38019981,unresolved
+shoot,Mars,Blue,g_plus5,Ler,phyB,-197.8949699,32.04981576,-55.63720184,unresolved
+shoot,Mars,Blue,g_plus5,phyA,phyB,-227.2472182,-18.39474782,-78.51604819,phyA
+shoot,Mars,Red,g_plus5,Ler,phyA,-57.2902846,27.70023284,-16.12698967,unresolved
+shoot,Mars,Red,g_plus5,Ler,phyB,-18.478923,56.77536847,15.838828,unresolved
+shoot,Mars,Red,g_plus5,phyA,phyB,-1.600942162,72.70994249,31.4940724,unresolved
+shoot,Mars,Red then blue,g_plus5,Ler,phyA,-69.67524481,13.51394871,-19.31559595,unresolved
+shoot,Mars,Red then blue,g_plus5,Ler,phyB,-135.8965105,-11.3699289,-59.37702787,Ler
+shoot,Mars,Red then blue,g_plus5,phyA,phyB,-121.1548909,19.23797667,-38.07666321,unresolved
